@@ -6,44 +6,50 @@ permalink: /research/
 
 <img class="hero" src="/jpgs/hero-research.jpg" alt="Widefield imaging, ECoG recording, and two-photon imaging of mouse cortex">
 
-The Liou Lab investigates the mechanisms of anesthetic-induced brain activity, with the goal of identifying novel applications of anesthetics for understanding and managing neuropsychiatric disorders. Our research integrates electrophysiological, optical, and computational modeling approaches. The lab primarily uses transgenic mouse models, studied using widefield calcium imaging, multiphoton microscopy, and in vivo extracellular electrophysiology. Our laboratory currently focuses on two major research directions.
+The Liou Lab studies the neural dynamics of unconscious brain states induced by anesthesia and sleep. Our long-term goal is to identify novel applications of anesthetics in diagnosing and managing neuropsychiatric disorders. We work in mice across spatial scales, from chronic EEG/ECoG to cortex-wide dual-color widefield calcium imaging and two-photon cellular imaging, and we manipulate specific neuronal populations with AAV- and DREADD-based tools. Computational analysis and modeling connect these measurements. Our laboratory currently focuses on two research directions.
 
 ## 1. Anesthesia, Consciousness, and Sleep: Exploring Brain States
 
-General anesthesia and natural sleep share fundamental electrophysiological similarities, including cortical slow waves — low-frequency, synchronized oscillations critical for maintaining excitatory and inhibitory (E/I) balance and cortical stability. Both states are characterized by significant shifts in neuronal activity, including slow waves—patterns of synchronized activity across neurons that dominate during deep sleep and some stages of anesthesia. Slow waves play an important role in shaping neuronal activity, maintaining a balance between excitatory and inhibitory signals (E/I balance) critical for healthy brain function.
+General anesthesia and natural sleep both produce large-scale cortical rhythms, including slow oscillations and, under deeper anesthesia, burst suppression. These rhythms arise from thalamocortical interactions and reflect the functional balance between excitatory and inhibitory (E/I) neuronal populations. We study how these rhythms are generated, how anesthesia and sleep differ, and how the cortex moves between these states.
 
 In this research direction, we address questions such as:
 
-1. How do the firing patterns of cortical neurons during anesthetic-induced slow waves compare to those during natural sleep?
-2. What role do these waves play in restoring brain network stability and functionality?
-3. Can anesthetic protocols be optimized to ameliorate sleep dysregulation or facilitate recovery from sleep disturbances associated with neurological and psychiatric conditions?
+1. How do excitatory and inhibitory neuronal populations fire during anesthetic-induced slow oscillations and burst suppression, compared with natural sleep?
+2. How do cortex and thalamus interact to generate these rhythms and to drive transitions between brain states?
+3. Can anesthetic-induced slow oscillations reproduce the restorative functions of natural sleep and improve neurocognitive outcomes after anesthesia?
 {: type="I"}
-
-We systematically characterize the electrophysiological signatures of these brain states, leveraging advanced optical imaging and electrophysiological recording techniques to uncover how brain activity evolves. This research advances our mechanistic understanding of anesthesia and sleep, with potential implications for developing therapies targeting neuropsychiatric conditions linked to sleep and consciousness.
 
 ## 2. Epilepsy and Neural Network Dynamics: Understanding and Intervening
 
-Epilepsy offers a unique lens through which to study how neural networks change and adapt—or fail to adapt—over time. Building on a foundation of longstanding collaborations and prior work in the field, our lab investigates the progression of neocortical network activity during epileptogenesis, the process by which a brain becomes susceptible to recurring seizures.
+Seizures are usually explained by too much excitation or too little inhibition. Our recent work shows a paradox: suppressing cortical glutamatergic (excitatory) neurons with an inhibitory Gi-DREADD produces synchronized interictal discharges and seizures confined to the DREADD-expressing focus ([preprint](https://doi.org/10.1101/2025.10.02.676593)). We use this model to study how a focal epileptic network emerges when E/I balance is pushed in an unexpected direction, and how it relates to the paradoxical hyperexcitation that can appear at the boundaries of anesthetic states.
 
 Some of the key questions we aim to answer include:
 
-1. How do neocortical neural activity patterns, connectivity, and information processing evolve during the onset of epilepsy?
-2. What mechanisms contribute to the transition from normal brain function to a state of chronic seizures?
+1. Why does suppressing excitatory neurons produce interictal discharges and seizures, and which neuronal populations drive this response?
+2. How do neocortical activity patterns and connectivity evolve as a focal epileptic network forms?
 {: type="I"}
 
-We use kindling models to induce and study neocortical epileptic activity in rodent models. Kindling allows us to gradually increase the brain’s susceptibility to seizures, providing a controlled way to examine changes in network dynamics. Our work includes testing innovative therapeutic approaches, including pharmacological interventions and electrophysiological techniques, to halt or reverse the progression of epilepsy.
-
-By integrating our studies of brain states and network dynamics, the Liou Lab seeks to contribute to the understanding of brain function and dysfunction. Through our research, we aim to open new avenues for treating complex neurological and psychiatric conditions, from sleep disorders to epilepsy.
+We combine chemogenetics with widefield calcium imaging, ECoG, and computational modeling. By integrating our studies of brain states and network dynamics, the Liou Lab seeks to open new avenues for treating complex neurological and psychiatric conditions, from sleep disorders to epilepsy.
 
 ## Collaborations
 
-Our lab benefits from a rich network of collaborations, which enhances our access to cutting-edge research tools and innovative ideas. Our active collaborators include (alphabetical order):
+Our active collaborators include (alphabetical order):
 
-- [Hui Fang](https://sites.dartmouth.edu/fang-group/) – Our partnership focuses on the design, development, and application of transparent electrode arrays in neuroscience. This collaboration involves developing novel optically compatible electrode technologies to enhance neural recording and stimulation techniques ([grant](https://vivo.weill.cornell.edu/display/grant-0000054680)).
-- [Brian Gill](https://www.neurosurgery.columbia.edu/profile/brian-j-gill-md) – Our ongoing project examines how epileptic activity arises in brain tissues that are infiltrated by glioma cells. This collaboration focuses on understanding the interactions between glioma cells and inhibitory neurons in the brain ([grant](https://vivo.weill.cornell.edu/display/grant-0000061838)).
-- [Theodore Schwartz](https://www.theodorehschwartzmd.com/) – We work together to understand how epileptic networks form and evolve. This project aims to understand how the excitatory and inhibitory balance evolves over the course of the kindling process.
-- [Elliot Smith](https://medicine.utah.edu/faculty/elliot-h-smith) – We are engaged in a human intracranial EEG project that explores anesthetic-associated slow waves and epilepsy. We aim to understand how mesoscopic brain activity controls information flow across various regions of the brain.
-- [Alipasha Vaziri](https://vaziri.rockefeller.edu/) – We work together on applying customized optical approaches to investigate consciousness and sleep-associated neuroscience topics. This collaboration involves the use of advanced optical systems to explore neural dynamics and cortical states ([grant](https://vivo.weill.cornell.edu/display/grant-0000054680)).
+- [Hui Fang](https://sites.dartmouth.edu/fang-group/) (Dartmouth) – Together we develop and validate the e-cranial window: transparent opto-electrical arrays, fabricated by the Fang Lab, that enable simultaneous EEG, dual-color calcium imaging, and electrical stimulation through the intact skull.
+- [Elliot Smith](https://medicine.utah.edu/faculty/elliot-h-smith) (University of Utah) – We are engaged in a human intracranial EEG project that explores anesthetic-associated slow waves and epilepsy. We aim to understand how mesoscopic brain activity controls information flow across various regions of the brain.
+- [Alipasha Vaziri](https://vaziri.rockefeller.edu/) (Rockefeller University) – We work together on volumetric multiphoton imaging, using advanced optical systems developed in the Vaziri Lab to explore neural dynamics and cortical states.
+
+## Funding
+
+**Current**
+
+- NIH/NIGMS R35GM166071 (MIRA), *Mechanistic Dissection of Anesthetic-Induced Cortical Dynamics in Consciousness, Neurocognitive Outcomes, and Neuropathology*, 2026–2031.
+- Weill Cornell Medicine, Mitchell Alan Ross Research Grant, *Mechanisms of paradoxical focal ictogenesis following suppression of cortical excitatory neurons*, 2026–2027.
+
+**Past**
+
+- Foundation for Anesthesia Education and Research (FAER), *Discovering neuronal firing patterns underlying anesthetic-induced slow waves*, 2023–2025.
+- NewYork-Presbyterian Hospital William Rhodes Center for Glioblastoma, Collaborative Research Initiative, *The Functional and Oncologic Relevance of a Synergistic GABAergic Antiepileptic Drug Regimen in Glioma-Associated Epilepsy*, 2024–2025, with Dr. Brian Gill (Columbia University).
 
 ## From Our Recordings
 

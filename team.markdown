@@ -20,23 +20,11 @@ permalink: /team/
 ## Lab Members
 
 <div class="member">
-  <img src="/jpgs/team-qianwei-zhou.jpg" alt="Dr. Qianwei Zhou">
+  <img src="/jpgs/team-placeholder-ch.jpg" alt="Chieh-min Hsu (photo coming soon)">
   <div>
-    <h3>Qianwei Zhou, Ph.D.</h3>
-    <p class="role">Postdoc · Computational Analyst</p>
-    <p>Email: <a href="mailto:qiz4008@med.cornell.edu">qiz4008@med.cornell.edu</a></p>
-    <p>Qianwei Zhou is a Postdoc Fellow in WCM. He received the Ph.D. degree in communication and information systems from the Shanghai Institute of Microsystem and Information Technology, University of Chinese Academic and Sciences, Shanghai, China, in 2014.</p>
-    <p>In July 2014, he joined Zhejiang University of Technology, Hangzhou, China, where he was an Associate Professor in the College of Computer Science and Technology. And he was also a visiting scholar in Imaging Research Division, Department of Radiology, University of Pittsburgh, USA, during 08/2018-08/2019. He has published scientific papers in international journals and conference proceedings, including the Nature Communications, IEEE Transactions on Industrial Electronics, IEEE Signal Processing Letters and IEEE Transactions on Magnetics. His research interests include the crossing field of machine learning and computer-aided design, Internet-of-Thing-related signal processing, pattern recognition and medical image understanding.</p>
-  </div>
-</div>
-
-<div class="member">
-  <img src="/jpgs/team-zhuojin-wu.jpg" alt="Dr. Zhuojin Wu">
-  <div>
-    <h3>Zhuojin Wu, M.D., Ph.D.</h3>
-    <p class="role">Visiting Scholar</p>
-    <p>Email: <a href="mailto:zhw4013@med.cornell.edu">zhw4013@med.cornell.edu</a></p>
-    <p>Zhuojin Wu is a Visiting Scholar in WCM. He received both his Ph.D. and bachelor’s degrees from Tongji Medical College, Huazhong University of Science and Technology. Then he began his postdoctoral research in the Department of Neurosurgery at Tongji Hospital. His primary research interests focus on epilepsy, with particular emphasis on understanding the fundamental mechanisms underlying epileptogenesis and developing innovative treatment approaches. Dr. Wu’s work integrates basic science research with clinical applications in neurosurgery, aiming to advance the management and therapeutic outcomes for patients with seizure disorders.</p>
+    <h3>Chieh-min Hsu</h3>
+    <p class="role">Visiting Fellow</p>
+    <p>Bio coming soon.</p>
   </div>
 </div>
 
@@ -44,42 +32,59 @@ permalink: /team/
   <img src="/jpgs/team-kunkun-zhang.jpg" alt="Kunkun Zhang">
   <div>
     <h3>Kunkun Zhang, B.S.</h3>
-    <p class="role">Visiting Scholar</p>
+    <p class="role">Visiting Graduate Student</p>
     <p>Email: <a href="mailto:kuz4001@med.cornell.edu">kuz4001@med.cornell.edu</a></p>
-    <p>Kunkun Zhang is a Visiting Research Associate at Weill Cornell Medicine (WCM). He received his B.S. degree from Nanyang Institute of Technology and is currently pursuing his Ph.D. in Engineering at Zhejiang University of Technology.</p>
+    <p>Kunkun Zhang is a Visiting Graduate Student at Weill Cornell Medicine (WCM). He received his B.S. degree from Nanyang Institute of Technology and is currently pursuing his Ph.D. in Engineering at Zhejiang University of Technology.</p>
     <p>Situated at the intersection of Computer Science and Neuroscience, his research focuses on AI for Neuroscience. Specifically, he is dedicated to exploring the latent space alignment of multimodal brain signals and developing robust decoding frameworks. His work aims to elucidate the fundamental mechanisms of neural encoding and decoding, with the ultimate goal of translating these insights into clinical applications.</p>
   </div>
 </div>
 
+## Associate Member
+
 <div class="member">
-  <img src="/jpgs/team-fengmin-cheng.jpg" alt="Fengmin Cheng">
+  <img src="/jpgs/team-qianwei-zhou.jpg" alt="Dr. Qianwei Zhou">
   <div>
-    <h3>Fengmin Cheng, B.S.</h3>
-    <p class="role">Visiting Scholar</p>
-    <p>Email: <a href="mailto:fec4009@med.cornell.edu">fec4009@med.cornell.edu</a></p>
-    <p>Fengmin Cheng is a Visiting Research Associate at Weill Cornell Medicine (WCM). She received her B.S. degree from Hunan University of Technology in 2020. She joined Zhejiang University of Technology in 2021 to pursue a Master's degree, and in 2023, she transitioned to the Ph.D. program.</p>
-    <p>Situated at the intersection of Computational Modeling and Neuroscience, her research focuses on applying computational approaches to investigate the neural mechanisms underlying anesthetic-induced brain states, with the ultimate goal of translating these insights into novel therapeutic strategies for neuropsychiatric disorders.</p>
+    <h3>Qianwei Zhou, Ph.D.</h3>
+    <p class="role">Associate Member · Computational Analyst</p>
+    <p>Qianwei Zhou was a postdoctoral researcher in the Liou Lab at Weill Cornell Medicine, where he studied sleep and anesthetic-induced brain rhythms, and he continues to work with the lab as an associate member. He received the Ph.D. degree in communication and information systems from the Shanghai Institute of Microsystem and Information Technology, University of Chinese Academy of Sciences, Shanghai, China, in 2014.</p>
+    <p>In July 2014, he joined Zhejiang University of Technology, Hangzhou, China, where he was an Associate Professor in the College of Computer Science and Technology. He was also a visiting scholar in the Imaging Research Division, Department of Radiology, University of Pittsburgh, USA, during 08/2018-08/2019. He has published scientific papers in international journals and conference proceedings, including Nature Communications, IEEE Transactions on Industrial Electronics, IEEE Signal Processing Letters and IEEE Transactions on Magnetics. His research interests include the crossing field of machine learning and computer-aided design, Internet-of-Things-related signal processing, pattern recognition and medical image understanding.</p>
   </div>
 </div>
 
-## Alumni
-
-<div class="member">
-  <img src="/jpgs/team-shiqiang-wu.jpg" alt="Dr. Shiqiang Wu">
-  <div>
-    <h3>Shiqiang Wu, M.D., Ph.D.</h3>
-    <p class="role">Former Visiting Scholar (2023–2025)</p>
-    <p>Email: <a href="mailto:shw4016@med.cornell.edu">shw4016@med.cornell.edu</a></p>
-    <p>Shiqiang Wu was a Visiting Scholar at Weill Cornell Medicine. Dr. Wu received both his M.D. and bachelor’s degree from Huazhong University of Science and Technology. He is an attending neurosurgeon at Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology. During his time in the Liou Lab, his basic science research focused on using custom-built widefield imaging systems, two-photon methods, and ECoG to understand the roles of different cell types in epilepsy and anesthetic states. Clinically, he focuses on the preoperative evaluation and surgical treatment of patients with epilepsy.</p>
+<div>
+<details class="alumni">
+  <summary>Alumni (4)</summary>
+  <div class="alum">
+    <img src="/jpgs/team-zhuojin-wu.jpg" alt="Dr. Zhuojin Wu">
+    <div>
+      <p><strong>Zhuojin Wu, M.D., Ph.D.</strong> · Visiting Fellow, 2025–2026</p>
+      <p>Studied epilepsy in rodent models. He received his Ph.D. and bachelor’s degrees from Tongji Medical College, Huazhong University of Science and Technology.</p>
+      <p class="now">Now: Resident, Department of Neurosurgery, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology</p>
+    </div>
   </div>
-</div>
-
-<div class="member">
-  <img src="/jpgs/team-aditya-iyer.jpg" alt="Aditya Iyer">
-  <div>
-    <h3>Aditya Iyer, B.S.</h3>
-    <p class="role">Former Research Technician</p>
-    <p>Email: <a href="mailto:adi4001@med.cornell.edu">adi4001@med.cornell.edu</a></p>
-    <p>Aditya Iyer served as a Research Technician in the Liou Lab for three years, specializing as a surgeon and experimentalist while also overseeing the management of the laboratory’s animal colonies. He received a B.S. in Biochemistry from Stony Brook University. His research focused on E- and I-neuron expression under two-photon microscopy with concurrent electrophysiology under various states of anesthesia. His work contributed to ongoing investigations into neural activity and functional brain dynamics under Dr. Liou’s supervision.</p>
+  <div class="alum">
+    <img src="/jpgs/team-fengmin-cheng.jpg" alt="Fengmin Cheng">
+    <div>
+      <p><strong>Fengmin Cheng, B.S.</strong> · Visiting Graduate Student, 2026</p>
+      <p>Applied deep learning and computational approaches to analyze anesthetic-induced brain activity.</p>
+      <p class="now">Now: Graduate student, College of Computer Science and Technology, Zhejiang University of Technology</p>
+    </div>
   </div>
+  <div class="alum">
+    <img src="/jpgs/team-aditya-iyer.jpg" alt="Aditya Iyer">
+    <div>
+      <p><strong>Aditya Iyer, B.S.</strong> · Research Technician, 2023–2026</p>
+      <p>Served as the lab’s surgeon and experimentalist and managed the animal colonies. He studied excitatory and inhibitory neurons with two-photon microscopy and concurrent electrophysiology under various states of anesthesia. B.S. in Biochemistry, Stony Brook University.</p>
+      <p class="now">Now: Medical student, Lake Erie College of Osteopathic Medicine</p>
+    </div>
+  </div>
+  <div class="alum">
+    <img src="/jpgs/team-shiqiang-wu.jpg" alt="Dr. Shiqiang Wu">
+    <div>
+      <p><strong>Shiqiang Wu, M.D., Ph.D.</strong> · Visiting Fellow, 2024–2025</p>
+      <p>Used custom-built widefield imaging, two-photon methods, and ECoG to study the roles of different cell types in epilepsy and anesthetic states.</p>
+      <p class="now">Now: Attending Physician, Department of Neurosurgery, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology</p>
+    </div>
+  </div>
+</details>
 </div>

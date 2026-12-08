@@ -66,3 +66,39 @@
     flex-direction: column;
   }
 }
+
+details.alumni {
+  margin-top: 32px;
+  border-top: 1px solid #e8e8e8;
+  padding-top: 16px;
+}
+
+details.alumni summary {
+  cursor: pointer;
+  font-size: 1.4em;
+  margin-bottom: 16px;
+}
+
+.alum {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.alum img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.alum p {
+  margin-bottom: 4px;
+}
+
+.alum .now {
+  color: #555;
+  font-size: 0.95em;
+}

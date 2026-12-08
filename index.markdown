@@ -8,23 +8,23 @@ list_title: Latest News
 
 ## Our Mission
 
-At the Liou Laboratory, we are dedicated to understanding brain activity under anesthesia. Our interdisciplinary research combines cutting-edge imaging, computational modeling, and neuroscience to advance impactful discoveries.
+At the Liou Laboratory, we study the neural dynamics of unconscious brain states induced by anesthesia and sleep. We combine electrophysiology, optical imaging, chemogenetics, and computational modeling in mice, with the long-term goal of finding novel applications of anesthetics in diagnosing and managing neuropsychiatric disorders.
 
 ## Key Research Areas
 
-### Neural Dynamics Under Anesthesia
+### Anesthesia, Consciousness, and Sleep
 
-We investigate how brain activity is altered during anesthesia using state-of-the-art imaging technologies.
+We investigate how anesthetic-induced brain rhythms, such as slow oscillations and burst suppression, arise from cortical and thalamic circuits, and how they compare with natural sleep.
 
 ### Epilepsy and Neural Network Dynamics
 
-We examine how neocortical networks evolve during epileptogenesis, aiming to identify novel therapeutic targets for seizure prevention and treatment.
+We study how suppressing cortical excitatory neurons can paradoxically trigger seizures, to understand how focal epileptic networks form.
 
 <div class="cards">
   <div class="card">
     <a href="/team/"><img src="/jpgs/home-lab-team.jpg" alt="Liou Lab team at group dinners"></a>
     <h3><a href="/team/">Lab Team</a></h3>
-    <p>Our team brings together experts in neurophysiology, computational modeling, anesthesiology, and neurosurgery to advance brain research.</p>
+    <p>Our team combines anesthesiology, systems neuroscience, and computational analysis. Meet our members and alumni.</p>
   </div>
   <div class="card">
     <a href="/research/"><img src="/jpgs/home-our-research.jpg" alt="Two-photon imaging and transparent electrode array"></a>
