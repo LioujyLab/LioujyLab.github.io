@@ -7,8 +7,6 @@ redirect_from:
   - /resources/
 ---
 
-<img class="hero" src="/jpgs/hero-research.jpg" alt="Widefield imaging, ECoG recording, and two-photon imaging of mouse cortex">
-
 The Liou Lab studies the neural dynamics of unconscious brain states induced by anesthesia and sleep. Our long-term goal is to identify novel applications of anesthetics in diagnosing and managing neuropsychiatric disorders. We work in mice across spatial scales, from chronic EEG/ECoG to cortex-wide dual-color widefield calcium imaging and two-photon cellular imaging, and we manipulate specific neuronal populations with AAV- and DREADD-based tools. Computational analysis and modeling connect these measurements. Our laboratory currently focuses on two research directions.
 
 ## 1. Anesthesia, Consciousness, and Sleep: Exploring Brain States
@@ -22,6 +20,19 @@ In this research direction, we address questions such as:
 3. Can anesthetic-induced slow oscillations reproduce the restorative functions of natural sleep and improve neurocognitive outcomes after anesthesia?
 {: type="I"}
 
+<figure class="fig">
+  <img src="/jpgs/ECoG-2p-2.jpg" alt="ECoG traces, a two-photon imaging volume, and transparent electrode arrays">
+  <figcaption>From our recordings: ECoG, two-photon imaging, and the transparent electrode arrays used to combine them.</figcaption>
+</figure>
+
+<div class="gallery">
+  <img src="/jpgs/ch1ch2(RGB).jpg" alt="Two-color two-photon image of cortical neurons" style="width: 300px;">
+  <video width="300" controls>
+    <source src="/jpgs/Video2PRawSample.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 ## 2. Epilepsy and Neural Network Dynamics: Understanding and Intervening
 
 Seizures are usually explained by too much excitation or too little inhibition. Our recent work shows a paradox: suppressing cortical glutamatergic (excitatory) neurons with an inhibitory Gi-DREADD produces synchronized interictal discharges and seizures confined to the DREADD-expressing focus ([preprint](https://doi.org/10.1101/2025.10.02.676593)). We use this model to study how a focal epileptic network emerges when E/I balance is pushed in an unexpected direction, and how it relates to the paradoxical hyperexcitation that can appear at the boundaries of anesthetic states.
@@ -32,7 +43,14 @@ Some of the key questions we aim to answer include:
 2. How do neocortical activity patterns and connectivity evolve as a focal epileptic network forms?
 {: type="I"}
 
-We combine chemogenetics with widefield calcium imaging, ECoG, and computational modeling. By integrating our studies of brain states and network dynamics, the Liou Lab seeks to open new avenues for treating complex neurological and psychiatric conditions, from sleep disorders to epilepsy.
+We combine chemogenetics with widefield calcium imaging, ECoG, and computational modeling in mice. Through clinical collaborations, we also analyze intracranial EEG recorded during general anesthesia to examine how human seizure onset zones respond to anesthetics.
+
+<figure class="fig">
+  <img src="/jpgs/soz-anesthesia-study.jpg" alt="Study design: intracranial EEG during anesthetic emergence and induction, and four hypothesized seizure onset zone differences">
+  <figcaption>Human intracranial EEG study: recordings during anesthetic emergence and induction, and the hypothesized differences of seizure onset zones (SOZ). With Dr. Chien-chen Chou; manuscript in preparation.</figcaption>
+</figure>
+
+By integrating our studies of brain states and network dynamics, the Liou Lab seeks to open new avenues for treating complex neurological and psychiatric conditions, from sleep disorders to epilepsy.
 
 ## Methods and Equipment
 
@@ -45,18 +63,6 @@ We combine chemogenetics with widefield calcium imaging, ECoG, and computational
 - **Brain-state control and behavior:** Anesthesia induction and maintenance (isoflurane, ketamine/xylazine), sleep/wake manipulation, head-fixed locomotion on a low-friction treadmill, and behavioral video monitoring.
 - **Transparent electrode arrays:** Through our collaboration with the Fang Lab, transparent opto-electrical ECoG arrays (the e-cranial window) for simultaneous EEG and calcium imaging.
 - **Computation:** Analysis pipelines in MATLAB and Python for time-series, spectral, and neural population analysis, and computational modeling.
-
-## From Our Recordings
-
-<img src="/jpgs/ECoG-2p-2.jpg" alt="ECoG traces recorded during two-photon imaging through a transparent electrode array" style="width: 100%;">
-
-<div class="gallery">
-  <img src="/jpgs/ch1ch2(RGB).jpg" alt="Two-color two-photon image of cortical neurons" style="width: 300px;">
-  <video width="300" controls>
-    <source src="/jpgs/Video2PRawSample.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</div>
 
 ## Collaborations
 

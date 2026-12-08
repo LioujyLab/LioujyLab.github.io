@@ -222,8 +222,11 @@ details.alumni[open] summary { margin-bottom: 18px; }
 .post-content ul li { margin-bottom: 8px; }
 .post-content h3 + ul { margin-top: 6px; }
 
-/* Research gallery */
-.gallery { gap: 40px; }
+/* Research figures and gallery */
+figure.fig { margin: 28px 0; }
+figure.fig img { width: 100%; height: auto; display: block; }
+figure.fig figcaption { color: var(--muted); font-size: 15px; margin-top: 8px; }
+.gallery { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; margin-bottom: 28px; }
 
 /* Footer */
 .site-footer {
