@@ -21,9 +21,8 @@
 title: Liou Lab
 email: jyl9010@med.cornell.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  The Liou Laboratory, Department of Anesthesiology, Weill Cornell Medicine.
-  525 East 68th Street, New York, NY 10065.
-  Official Weill Cornell page: lioulab.weill.cornell.edu
+  The Liou Lab at Weill Cornell Medicine studies the neural dynamics of
+  anesthesia, sleep, and epilepsy in mice.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://LioujyLab.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: LioujyLab
