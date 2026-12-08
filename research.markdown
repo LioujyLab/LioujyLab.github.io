@@ -2,6 +2,9 @@
 layout: page
 title: Research
 permalink: /research/
+redirect_from:
+  - /about/
+  - /resources/
 ---
 
 <img class="hero" src="/jpgs/hero-research.jpg" alt="Widefield imaging, ECoG recording, and two-photon imaging of mouse cortex">
@@ -31,6 +34,30 @@ Some of the key questions we aim to answer include:
 
 We combine chemogenetics with widefield calcium imaging, ECoG, and computational modeling. By integrating our studies of brain states and network dynamics, the Liou Lab seeks to open new avenues for treating complex neurological and psychiatric conditions, from sleep disorders to epilepsy.
 
+## Methods and Equipment
+
+<img src="/jpgs/hero-resources.jpg" alt="Liou Lab microscopy and electrophysiology equipment" style="max-width: 100%;">
+
+- **Electrophysiology:** Chronic EEG/ECoG and extracellular recordings with Michigan probes in freely behaving and head-fixed mice, including 24-hour multi-session recordings, on Open Ephys and Intan RHS systems (Intan RHS also supports electrical stimulation). A commutator supports tethered recordings in freely moving mice.
+- **Optical imaging:** Cortex-wide dual-color widefield calcium imaging of excitatory and inhibitory populations, aligned with electrophysiology, and cellular-resolution two-photon imaging on a Bruker multiphoton microscope.
+- **Surgery:** Craniotomy (including robotic, Craniobot-assisted craniotomy), chronic cranial windows, headplates, and EEG/ECoG electrode implantation on a stereotaxic platform with isoflurane anesthesia.
+- **Circuit manipulation:** AAV delivery by retro-orbital or intracranial stereotaxic injection, and DREADD-based chemogenetics.
+- **Brain-state control and behavior:** Anesthesia induction and maintenance (isoflurane, ketamine/xylazine), sleep/wake manipulation, head-fixed locomotion on a low-friction treadmill, and behavioral video monitoring.
+- **Transparent electrode arrays:** Through our collaboration with the Fang Lab, transparent opto-electrical ECoG arrays (the e-cranial window) for simultaneous EEG and calcium imaging.
+- **Computation:** Analysis pipelines in MATLAB and Python for time-series, spectral, and neural population analysis, and computational modeling.
+
+## From Our Recordings
+
+<img src="/jpgs/ECoG-2p-2.jpg" alt="ECoG traces recorded during two-photon imaging through a transparent electrode array" style="width: 100%;">
+
+<div class="gallery">
+  <img src="/jpgs/ch1ch2(RGB).jpg" alt="Two-color two-photon image of cortical neurons" style="width: 300px;">
+  <video width="300" controls>
+    <source src="/jpgs/Video2PRawSample.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 ## Collaborations
 
 Our active collaborators include (alphabetical order):
@@ -51,15 +78,3 @@ Our active collaborators include (alphabetical order):
 
 - Foundation for Anesthesia Education and Research (FAER), *Discovering neuronal firing patterns underlying anesthetic-induced slow waves*, 2023–2025.
 - NewYork-Presbyterian Hospital William Rhodes Center for Glioblastoma, Collaborative Research Initiative, *The Functional and Oncologic Relevance of a Synergistic GABAergic Antiepileptic Drug Regimen in Glioma-Associated Epilepsy*, 2024–2025, with Dr. Brian Gill (Columbia University).
-
-## From Our Recordings
-
-<img src="/jpgs/ECoG-2p-2.jpg" alt="ECoG traces recorded during two-photon imaging through a transparent electrode array" style="width: 100%;">
-
-<div class="gallery">
-  <img src="/jpgs/ch1ch2(RGB).jpg" alt="Two-color two-photon image of cortical neurons" style="width: 300px;">
-  <video width="300" controls>
-    <source src="/jpgs/Video2PRawSample.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</div>
