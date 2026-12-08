@@ -27,7 +27,7 @@ redirect_from:
     <p>How anesthetic-induced brain rhythms, such as slow oscillations and burst suppression, arise from cortical and thalamic circuits, and how they compare with natural sleep.</p>
   </div>
   <div class="card">
-    <a href="/research/#2-epilepsy-and-neural-network-dynamics-understanding-and-intervening"><img src="/jpgs/ECoG-2p-2.jpg" alt="ECoG traces recorded during two-photon imaging"></a>
+    <a href="/research/#2-epilepsy-and-neural-network-dynamics-understanding-and-intervening"><img src="/jpgs/home-ecog.jpg" alt="Multichannel ECoG traces from mouse cortex"></a>
     <h3><a href="/research/#2-epilepsy-and-neural-network-dynamics-understanding-and-intervening">Epilepsy and Neural Network Dynamics</a></h3>
     <p>How suppressing cortical excitatory neurons can paradoxically trigger seizures, and what this reveals about how focal epileptic networks form.</p>
   </div>
