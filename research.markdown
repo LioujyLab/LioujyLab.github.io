@@ -35,6 +35,7 @@ We combine chemogenetics with widefield calcium imaging, ECoG, and computational
 
 Our active collaborators include (alphabetical order):
 
+- [Chien-chen Chou](https://orcid.org/0000-0002-0606-377X) (Taipei Veterans General Hospital and National Yang Ming Chiao Tung University) – We collaborate on human intracranial EEG studies of how general anesthesia affects the epileptic brain.
 - [Hui Fang](https://sites.dartmouth.edu/fang-group/) (Dartmouth) – Together we develop and validate the e-cranial window: transparent opto-electrical arrays, fabricated by the Fang Lab, that enable simultaneous EEG, dual-color calcium imaging, and electrical stimulation through the intact skull.
 - [Elliot Smith](https://medicine.utah.edu/faculty/elliot-h-smith) (University of Utah) – We are engaged in a human intracranial EEG project that explores anesthetic-associated slow waves and epilepsy. We aim to understand how mesoscopic brain activity controls information flow across various regions of the brain.
 - [Alipasha Vaziri](https://vaziri.rockefeller.edu/) (Rockefeller University) – We work together on volumetric multiphoton imaging, using advanced optical systems developed in the Vaziri Lab to explore neural dynamics and cortical states.

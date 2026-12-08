@@ -10,10 +10,12 @@ Publications by members of the Liou Lab, listed by year. Titles link to the publ
 
 ### 2026
 
+- Santra K, Barber K, Logiacco F, Frechou MA, Bellafard A, **Liou J-Y**, Vaziri A. [Cellular-resolution three-photon ultra-deep imaging (TrUDI) of neuronal population activity at 2-mm depth in the mammalian brain](https://doi.org/10.1038/s41592-026-03251-2). *Nature Methods*, 2026.
 - Barber K, Goldstein PA, **Liou J-Y**. [Uncovering the Cortical Code of Anesthesia-Induced Loss of Consciousness](https://doi.org/10.1213/ANE.0000000000007760). *Anesthesia & Analgesia*, 2026.
 
 ### 2025
 
+- Wu S, Zhou Q, Ryu J, Li G, Iyer A, Gill B, Ma H, Fang H, Schevon CA, Schwartz TH, **Liou J-Y**. [Suppressing cortical glutamatergic neurons produces paradoxical interictal discharges and seizures](https://doi.org/10.1101/2025.10.02.676593). *bioRxiv* (preprint), 2025.
 - Qiang Y, Gu W, Jang D, Shin Y, Seo KJin, Li G, Vinnikova S, Wu S, Iyer A, Artoni P, Ryu J, Bai T, Dhawan V, Medalla M, Rosene DL, Moore TL, Koppes AN, Koppes R, **Liou J-Y**, Chandrasekaran C, Cui XTracy, Wang S, Fang H. [Monolithic three-dimensional neural probes from deterministic rolling of soft electronics](https://doi.org/10.1038/s41928-025-01431-0). *Nature Electronics*, 2025.
 - Zarr VM, **Liou J-Y**, Merricks EM, Davis TS, Thomson K, Greger B, House PA, Emerson RG, Goodman RR, McKhann, II GM, Sheth SA, Schevon CA, Rolston JD, Smith EH. [Protocol for detecting and analyzing non-oscillatory traveling waves from high-spatiotemporal-resolution human electrophysiological recordings](https://doi.org/10.1016/j.xpro.2025.103659). *STAR Protocols*, 2025.
 - Niemeyer JE, Luo P, Pons C, Wu S, Ma H, **Liou J-Y**, Surinach D, Kodandaramaiah SB, Schwartz TH. [Seizure network characterization by functional connectivity mapping and manipulation](https://doi.org/10.1117/1.NPh.12.S1.S14605). *Neurophotonics*, 2025.
@@ -29,6 +31,7 @@ Publications by members of the Liou Lab, listed by year. Titles link to the publ
 ### 2023
 
 - Luo P, Yang F, Li J, Niemeyer JE, Zhan F, Estin J, Zhao M, Li D, Lin W, **Liou J-Y**, Ma H, Schwartz TH. [Excitatory–inhibitory mismatch shapes node recruitment in an epileptic network](https://doi.org/10.1111/epi.17638Digital Object Identifier (DOI)). *Epilepsia*, 2023.
+- Chapter 62, Magnetic Resonance Imaging. In: *Yao & Artusio’s Anesthesiology: Problem-Oriented Patient Management*. Lippincott Williams & Wilkins, 2023.
 
 ### 2022
 
@@ -64,7 +67,17 @@ Publications by members of the Liou Lab, listed by year. Titles link to the publ
 ### 2016
 
 - Smith EH, **Liou J-Y**, Davis TS, Merricks EM, Kellis SS, Weiss SA, Greger B, House PA, 2nd GMMcKhann, Goodman RR, Emerson RG, Bateman LM, Trevelyan AJ, Schevon CA. [The ictal wavefront is the spatiotemporal source of discharges during spontaneous human seizures](https://doi.org/10.1038/ncomms11098). *Nature Communications*, 2016.
+- Pan MK, Kuo SH, Tai CH, **Liou J-Y**, Pei JC, Chang CY, Wang YM, Liu WC, Wang TR, Lai WS, Kuo CC. [Neuronal firing patterns outweigh circuitry oscillations in parkinsonian motor control](https://doi.org/10.1172/JCI88170). *The Journal of Clinical Investigation*, 2016.
+- Kuo SH, Lin CY, Wang J, **Liou J-Y**, Pan MK, Louis RJ, Wu WP, Gutierrez J, Louis ED, Faust PL. [Deep brain stimulation and climbing fiber synaptic pathology in essential tremor](https://doi.org/10.1002/ana.24728). *Annals of Neurology*, 2016.
+- Lee CJ, Tsao PN, Chen CY, Hsieh WS, **Liou J-Y**, Chou HC. [Prenatal Therapy Improves the Survival of Premature Infants with Congenital Chylothorax](https://doi.org/10.1016/j.pedneo.2015.07.001). *Pediatrics & Neonatology*, 2016.
 
+### 2015
+
+- Nordli DR, **Liou J-Y**. [Understanding the comparative effectiveness of treatment in pediatric epilepsy: Call to action](https://doi.org/10.1212/WNL.0000000000001672). *Neurology*, 2015.
+
+### 2012
+
+- **Liou J-Y**, Mu CF, Hsu CY. [Medical appointment no-shows associated with poor glycaemic control among Taiwanese aborigines](https://doi.org/10.1111/j.1440-1584.2012.01310.x). *Australian Journal of Rural Health*, 2012.
 ## Additional Publications by Lab Members
 
 ### 2026
