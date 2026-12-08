@@ -30,7 +30,7 @@ Publications by members of the Liou Lab, listed by year. Titles link to the publ
 
 ### 2023
 
-- Luo P, Yang F, Li J, Niemeyer JE, Zhan F, Estin J, Zhao M, Li D, Lin W, **Liou J-Y**, Ma H, Schwartz TH. [Excitatory–inhibitory mismatch shapes node recruitment in an epileptic network](https://doi.org/10.1111/epi.17638Digital Object Identifier (DOI)). *Epilepsia*, 2023.
+- Luo P, Yang F, Li J, Niemeyer JE, Zhan F, Estin J, Zhao M, Li D, Lin W, **Liou J-Y**, Ma H, Schwartz TH. [Excitatory–inhibitory mismatch shapes node recruitment in an epileptic network](https://doi.org/10.1111/epi.17638). *Epilepsia*, 2023.
 - Chapter 62, Magnetic Resonance Imaging. In: *Yao & Artusio’s Anesthesiology: Problem-Oriented Patient Management*. Lippincott Williams & Wilkins, 2023.
 
 ### 2022
