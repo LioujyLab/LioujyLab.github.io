@@ -20,15 +20,6 @@ permalink: /team/
 ## Lab Members
 
 <div class="member">
-  <img src="/jpgs/team-placeholder-ch.jpg" alt="Chieh-min Hsu (photo coming soon)">
-  <div>
-    <h3>Chieh-min Hsu</h3>
-    <p class="role">Visiting Fellow</p>
-    <p>Bio coming soon.</p>
-  </div>
-</div>
-
-<div class="member">
   <img src="/jpgs/team-kunkun-zhang.jpg" alt="Kunkun Zhang">
   <div>
     <h3>Kunkun Zhang, B.S.</h3>
@@ -53,7 +44,23 @@ permalink: /team/
 
 <div>
 <details class="alumni">
-  <summary>Alumni (4)</summary>
+  <summary>Alumni (5)</summary>
+  <div class="alum">
+    <img src="/jpgs/team-aditya-iyer.jpg" alt="Aditya Iyer">
+    <div>
+      <p><strong>Aditya Iyer, B.S.</strong> · Research Technician, 2023–2026</p>
+      <p>Served as the lab’s surgeon and experimentalist and managed the animal colonies. He studied excitatory and inhibitory neurons with two-photon microscopy and concurrent electrophysiology under various states of anesthesia. B.S. in Biochemistry, Stony Brook University.</p>
+      <p class="now">Now: Medical student, Lake Erie College of Osteopathic Medicine</p>
+    </div>
+  </div>
+  <div class="alum">
+    <img src="/jpgs/team-shiqiang-wu.jpg" alt="Dr. Shiqiang Wu">
+    <div>
+      <p><strong>Shiqiang Wu, M.D., Ph.D.</strong> · Visiting Fellow, 2024–2025</p>
+      <p>Used custom-built widefield imaging, two-photon methods, and ECoG to study the roles of different cell types in epilepsy and anesthetic states.</p>
+      <p class="now">Now: Attending Physician, Department of Neurosurgery, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology</p>
+    </div>
+  </div>
   <div class="alum">
     <img src="/jpgs/team-zhuojin-wu.jpg" alt="Dr. Zhuojin Wu">
     <div>
@@ -71,19 +78,11 @@ permalink: /team/
     </div>
   </div>
   <div class="alum">
-    <img src="/jpgs/team-aditya-iyer.jpg" alt="Aditya Iyer">
+    <img src="/jpgs/team-chieh-min-hsu.jpg" alt="Dr. Chieh-min Hsu">
     <div>
-      <p><strong>Aditya Iyer, B.S.</strong> · Research Technician, 2023–2026</p>
-      <p>Served as the lab’s surgeon and experimentalist and managed the animal colonies. He studied excitatory and inhibitory neurons with two-photon microscopy and concurrent electrophysiology under various states of anesthesia. B.S. in Biochemistry, Stony Brook University.</p>
-      <p class="now">Now: Medical student, Lake Erie College of Osteopathic Medicine</p>
-    </div>
-  </div>
-  <div class="alum">
-    <img src="/jpgs/team-shiqiang-wu.jpg" alt="Dr. Shiqiang Wu">
-    <div>
-      <p><strong>Shiqiang Wu, M.D., Ph.D.</strong> · Visiting Fellow, 2024–2025</p>
-      <p>Used custom-built widefield imaging, two-photon methods, and ECoG to study the roles of different cell types in epilepsy and anesthetic states.</p>
-      <p class="now">Now: Attending Physician, Department of Neurosurgery, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology</p>
+      <p><strong>Chieh-min Hsu, M.D.</strong> · Visiting Research Fellow, 2026</p>
+      <p>Board-certified anesthesiologist specializing in pediatric and obstetric anesthesia, with long-standing work in medical education, patient safety, and quality improvement. Joined the lab to bridge clinical anesthesiology and neuroscience to advance perioperative care.</p>
+      <p class="now">Now: Chief, Division of Pediatric and Obstetric Anesthesia, China Medical University Hospital, Taiwan</p>
     </div>
   </div>
 </details>
