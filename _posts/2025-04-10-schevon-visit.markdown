@@ -13,6 +13,6 @@ We concluded the visit with a group dinner, where we continued our conversations
 
 We sincerely thank Dr. Schevon for her visit and valuable feedback, and we look forward to future interactions!
 
-![Dr. Catherine A. Schevon with Principal Investigator Jyun-you Liou during her visit to Liou Lab](/jpgs/p-20250410-lab.jpeg)
+![Dr. Catherine A. Schevon with Principal Investigator Jyun-you Liou during her visit to Liou Lab](/media/p-20250410-lab.jpeg)
 
-![Liou Lab team and Dr. Catherine A. Schevon at a group dinner after a day of scientific discussions](/jpgs/p-20250410-dinner.jpeg)
+![Liou Lab team and Dr. Catherine A. Schevon at a group dinner after a day of scientific discussions](/media/p-20250410-dinner.jpeg)

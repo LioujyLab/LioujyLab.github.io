@@ -5,7 +5,7 @@ redirect_from:
   - /news/
 ---
 
-<section class="home-banner" style="background-image: url('/jpgs/hero-home.jpg');">
+<section class="home-banner" style="background-image: url('/media/hero-home.jpg');">
   <div class="banner-text">
     <h1>Liou Lab</h1>
     <p>Neural dynamics of anesthesia, sleep, and epilepsy · Department of Anesthesiology, Weill Cornell Medicine</p>
@@ -22,17 +22,17 @@ redirect_from:
 
 <div class="cards">
   <div class="card">
-    <a href="/research/#1-anesthesia-consciousness-and-sleep-exploring-brain-states"><img src="/jpgs/home-our-research.jpg" alt="Two-photon imaging and transparent electrode array"></a>
+    <a href="/research/#1-anesthesia-consciousness-and-sleep-exploring-brain-states"><img src="/media/home-our-research.jpg" alt="Two-photon imaging and transparent electrode array"></a>
     <h3><a href="/research/#1-anesthesia-consciousness-and-sleep-exploring-brain-states">Anesthesia, Consciousness, and Sleep</a></h3>
     <p>How anesthetic-induced brain rhythms, such as slow oscillations and burst suppression, arise from cortical and thalamic circuits, and how they compare with natural sleep.</p>
   </div>
   <div class="card">
-    <a href="/research/#2-epilepsy-and-neural-network-dynamics-understanding-and-intervening"><img src="/jpgs/home-ecog.jpg" alt="Multichannel ECoG traces from mouse cortex"></a>
+    <a href="/research/#2-epilepsy-and-neural-network-dynamics-understanding-and-intervening"><img src="/media/home-ecog.jpg" alt="Multichannel ECoG traces from mouse cortex"></a>
     <h3><a href="/research/#2-epilepsy-and-neural-network-dynamics-understanding-and-intervening">Epilepsy and Neural Network Dynamics</a></h3>
     <p>How suppressing cortical excitatory neurons can paradoxically trigger seizures, and what this reveals about how focal epileptic networks form.</p>
   </div>
   <div class="card">
-    <a href="/team/"><img src="/jpgs/home-lab-team.jpg" alt="Liou Lab team at group dinners"></a>
+    <a href="/team/"><img src="/media/home-lab-team.jpg" alt="Liou Lab team at group dinners"></a>
     <h3><a href="/team/">Lab Team</a></h3>
     <p>Our team combines anesthesiology, systems neuroscience, and computational analysis. Meet our members and alumni.</p>
   </div>

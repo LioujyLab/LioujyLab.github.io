@@ -21,14 +21,14 @@ In this research direction, we address questions such as:
 {: type="I"}
 
 <figure class="fig">
-  <img src="/jpgs/ECoG-2p-2.jpg" alt="ECoG traces, a two-photon imaging volume, and transparent electrode arrays">
+  <img src="/media/ECoG-2p-2.jpg" alt="ECoG traces, a two-photon imaging volume, and transparent electrode arrays">
   <figcaption>From our recordings: ECoG, two-photon imaging, and the transparent electrode arrays used to combine them.</figcaption>
 </figure>
 
 <div class="gallery">
-  <img src="/jpgs/ch1ch2(RGB).jpg" alt="Two-color two-photon image of cortical neurons" style="width: 300px;">
+  <img src="/media/ch1ch2(RGB).jpg" alt="Two-color two-photon image of cortical neurons" style="width: 300px;">
   <video width="300" controls>
-    <source src="/jpgs/Video2PRawSample.mp4" type="video/mp4">
+    <source src="/media/Video2PRawSample.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 </div>
@@ -46,7 +46,7 @@ Some of the key questions we aim to answer include:
 We combine chemogenetics with widefield calcium imaging, ECoG, and computational modeling in mice. Through clinical collaborations, we also analyze intracranial EEG recorded during general anesthesia to examine how human seizure onset zones respond to anesthetics.
 
 <figure class="fig">
-  <img src="/jpgs/soz-anesthesia-study.jpg" alt="Study design: intracranial EEG during anesthetic emergence and induction, and four hypothesized seizure onset zone differences">
+  <img src="/media/soz-anesthesia-study.jpg" alt="Study design: intracranial EEG during anesthetic emergence and induction, and four hypothesized seizure onset zone differences">
   <figcaption>Human intracranial EEG study: recordings during anesthetic emergence and induction, and the hypothesized differences of seizure onset zones (SOZ). With Dr. Chien-chen Chou; manuscript in preparation.</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ By integrating our studies of brain states and network dynamics, the Liou Lab se
 
 ## Methods and Equipment
 
-<img src="/jpgs/hero-resources.jpg" alt="Liou Lab microscopy and electrophysiology equipment" style="max-width: 100%;">
+<img src="/media/hero-resources.jpg" alt="Liou Lab microscopy and electrophysiology equipment" style="max-width: 100%;">
 
 - **Electrophysiology:** Chronic EEG/ECoG and extracellular recordings with Michigan probes in freely behaving and head-fixed mice, including 24-hour multi-session recordings, on Open Ephys and Intan RHS systems (Intan RHS also supports electrical stimulation). A commutator supports tethered recordings in freely moving mice.
 - **Optical imaging:** Cortex-wide dual-color widefield calcium imaging of excitatory and inhibitory populations, aligned with electrophysiology, and cellular-resolution two-photon imaging on a Bruker multiphoton microscope.
